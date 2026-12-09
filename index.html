@@ -31,6 +31,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700..800&family=DM+Mono:wght@500&display=swap">
 <link rel="stylesheet" href="/assets/home.css?v=1">
+<link rel="stylesheet" href="/assets/platform.css?v=1">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Super Pack Center", "url": "https://superpackcenter.com/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Super Pack Center", "url": "https://superpackcenter.com/", "logo": "https://superpackcenter.com/apple-touch-icon.png"}</script>
 <style>.cc{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:640px;margin:0 auto;background:#1f1a33;color:#fff6e5;border-radius:14px;padding:14px 16px;font:15px/1.45 system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35)}.cc a{color:#ffc83d}.cc div{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}.cc button{font:inherit;font-weight:700;padding:9px 16px;border-radius:10px;border:2px solid #fff6e5;cursor:pointer;background:transparent;color:#fff6e5}.cc button.y{background:#ffc83d;color:#1f1a33;border-color:#ffc83d}</style>
@@ -45,6 +46,7 @@ document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e
 if(/\.pdf(\?|#|$)/i.test(h))gtag("event","pdf_download",{file_name:h.split("/").pop().split("?")[0],page_path:location.pathname});
 else if(/amazon\.com|linksynergy\.com/i.test(h))gtag("event","affiliate_click",{store:/amazon/i.test(h)?"amazon":"etsy",link_url:h,page_path:location.pathname});
 else if(/pinterest\.com\/pin\/create/i.test(h))gtag("event","pinterest_save",{page_path:location.pathname});},true)})();</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Super Pack Center", "url": "https://superpackcenter.com/", "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://superpackcenter.com/coloring-pages/?q={search_term_string}"}, "query-input": "required name=search_term_string"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -72,12 +74,12 @@ else if(/pinterest\.com\/pin\/create/i.test(h))gtag("event","pinterest_save",{pa
     </a>
     <nav aria-label="Main">
       <ul class="nav-list">
-        <li><a href="/printables/">Free printables</a></li>
-        <li><a href="/coloring-pages/dinosaurs/">Dinosaurs</a></li>
-        <li><a href="/coloring-pages/thanksgiving/">Thanksgiving</a></li>
+        <li><a href="/coloring-pages/">Coloring pages</a></li>
+        <li><a href="/color-online/">Color online</a></li>
         <li><a href="/coloring-pages/christmas/">Christmas</a></li>
+        <li><a href="/printables/">Printables</a></li>
         <li><a href="/articles/">Articles</a></li>
-        <li><a href="/about/">About</a></li>
+        <li><a href="/favorites/">Favorites<span class="nav-fav-count" hidden>0</span></a></li>
       </ul>
     </nav>
   </div>
@@ -119,6 +121,28 @@ else if(/pinterest\.com\/pin\/create/i.test(h))gtag("event","pinterest_save",{pa
     </div>
   </div>
 </section>
+<!-- spc:find -->
+<section class="find" aria-labelledby="find-title">
+  <div class="wrap">
+    <h2 id="find-title">Find a coloring page</h2>
+    <p class="find-sub">Search 47 free printable coloring pages, or jump straight to a topic.</p>
+    <form class="pf-search" role="search" action="/coloring-pages/" method="get" data-search-redirect>
+      <label class="pf-sr" for="home-q">Search coloring pages</label>
+      <input id="home-q" name="q" type="search" placeholder="Try: cat, Santa, dinosaur, flower…" autocomplete="off" enterkeyhint="search">
+      <button class="btn" type="submit">Search</button>
+    </form>
+    <ul class="lib-chips" aria-label="Topics"><li><a class="chip" href="/coloring-pages/?cat=animals">Animals</a></li><li><a class="chip" href="/coloring-pages/?cat=dinosaurs">Dinosaurs</a></li><li><a class="chip" href="/coloring-pages/?cat=cats">Cats</a></li><li><a class="chip" href="/coloring-pages/?cat=nature">Flowers &amp; Nature</a></li><li><a class="chip" href="/coloring-pages/?cat=easy">Easy pages</a></li><li><a class="chip" href="/coloring-pages/?cat=christmas">Christmas</a></li><li><a class="chip" href="/coloring-pages/?cat=winter">Winter</a></li><li><a class="chip" href="/coloring-pages/?cat=thanksgiving">Thanksgiving</a></li><li><a class="chip" href="/coloring-pages/?cat=valentines">Valentine&#x27;s Day</a></li><li><a class="chip" href="/coloring-pages/?cat=holidays">Holidays</a></li><li><a class="chip" href="/coloring-pages/">All pages</a></li></ul>
+    <div class="find-row">
+      <div><h3>New coloring pages</h3><ul class="mini-grid"><li><a href="/coloring-pages/christmas/snow-globe/"><picture><source srcset="/previews/thumbs/snow-globe-coloring-page.webp" type="image/webp"><img src="/previews/thumbs/snow-globe-coloring-page.jpg" width="480" height="621" alt="Black and white coloring page of a snow globe with a snowman in a top hat and two Christmas trees inside, falling snow and a base with a name plate" loading="lazy" decoding="async"></picture>Snow Globe</a></li><li><a href="/coloring-pages/christmas/gingerbread-man/"><picture><source srcset="/previews/thumbs/gingerbread-man-coloring-page.webp" type="image/webp"><img src="/previews/thumbs/gingerbread-man-coloring-page.jpg" width="480" height="621" alt="Black and white coloring page of a smiling gingerbread man with a bow tie, three buttons and icing on his arms and feet, between two candy canes" loading="lazy" decoding="async"></picture>Gingerbread Man</a></li><li><a href="/coloring-pages/christmas/christmas-lights/"><picture><source srcset="/previews/thumbs/christmas-lights-coloring-page.webp" type="image/webp"><img src="/previews/thumbs/christmas-lights-coloring-page.jpg" width="480" height="621" alt="Black and white coloring page of three strings of Christmas lights with many bulbs hanging from wavy wires, with stars and snowflakes" loading="lazy" decoding="async"></picture>Christmas Lights</a></li><li><a href="/coloring-pages/christmas/santa-claus/"><picture><source srcset="/previews/thumbs/santa-claus-coloring-page.webp" type="image/webp"><img src="/previews/thumbs/santa-claus-coloring-page.jpg" width="480" height="621" alt="Black and white coloring page of a jolly Santa Claus waving, with a big beard, a hat with a pom-pom, a belt with a buckle and two wrapped presents" loading="lazy" decoding="async"></picture>Santa Claus</a></li><li><a href="/coloring-pages/christmas/polar-bear/"><picture><source srcset="/previews/thumbs/polar-bear-coloring-page.webp" type="image/webp"><img src="/previews/thumbs/polar-bear-coloring-page.jpg" width="480" height="621" alt="Black and white coloring page of a cute polar bear sitting in the snow wearing a striped scarf, with snowflakes and a small igloo" loading="lazy" decoding="async"></picture>Polar Bear</a></li><li><a href="/coloring-pages/christmas/christmas-elf/"><picture><source srcset="/previews/thumbs/christmas-elf-coloring-page.webp" type="image/webp"><img src="/previews/thumbs/christmas-elf-coloring-page.jpg" width="480" height="621" alt="Black and white coloring page of a smiling Christmas elf with pointy ears, a hat with a bell, striped tights and curly shoes, holding a gift, between two candy canes" loading="lazy" decoding="async"></picture>Christmas Elf</a></li></ul><p class="more"><a href="/coloring-pages/">See all 47 coloring pages</a></p></div>
+      <div class="color-cta"><span class="swatches" aria-hidden="true"><span style="background:#F0523F"></span><span style="background:#FFC83D"></span><span style="background:#2B66E8"></span><span style="background:#7DBE4E"></span></span>
+        <h3>Color online, no printer needed</h3><p>Tap to fill, paint with a brush, zoom in for the small spaces, then save or print your picture. Works on tablets and phones.</p>
+        <a class="btn" href="/color-online/">Start coloring online</a></div>
+    </div>
+    <div class="recent-wrap" id="recent-wrap" hidden><h3>Recently viewed</h3><ul class="mini-grid" id="recent-list" data-max="6"></ul></div>
+    <div class="ad-slot" data-ad="home"></div>
+  </div>
+</section>
+<!-- /spc:find -->
 
 <!-- ============ 1. Why it prints right ============ -->
 <section class="section why" data-live>
@@ -396,5 +420,7 @@ else if(/pinterest\.com\/pin\/create/i.test(h))gtag("event","pinterest_save",{pa
 </footer>
 
 <script src="/assets/home.js?v=1" defer></script>
+<script src="/assets/ads-config.js?v=1" defer></script>
+<script src="/assets/platform.js?v=1" defer></script>
 </body>
 </html>
