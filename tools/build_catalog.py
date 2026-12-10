@@ -31,6 +31,7 @@ SITE = "https://superpackcenter.com"
 esc = lambda s: html.escape(str(s), quote=True)
 
 HUBS = {  # category folder -> (label, tags)
+    "farm-animals": ("Farm Animals", ["farm", "animals"]),
     "cats": ("Cats", ["cats", "animals"]),
     "dinosaurs": ("Dinosaurs", ["dinosaurs", "animals"]),
     "flowers": ("Flowers & Nature", ["nature"]),
@@ -40,13 +41,13 @@ HUBS = {  # category folder -> (label, tags)
     "easy": ("Easy pages", ["easy"]),
 }
 TAG_LABELS = [  # chip order in the library; a chip only shows when it has pages
-    ("animals", "Animals"), ("dinosaurs", "Dinosaurs"), ("cats", "Cats"), ("nature", "Flowers & Nature"),
+    ("animals", "Animals"), ("farm", "Farm Animals"), ("dinosaurs", "Dinosaurs"), ("cats", "Cats"), ("nature", "Flowers & Nature"),
     ("easy", "Easy pages"), ("christmas", "Christmas"), ("winter", "Winter"), ("thanksgiving", "Thanksgiving"),
     ("valentines", "Valentine's Day"), ("holidays", "Holidays"),
 ]
 EXTRA_TAGS = {
     "reindeer": ["animals", "winter"], "penguin": ["animals", "winter"], "polar-bear": ["animals", "winter"],
-    "squirrel": ["animals", "nature"], "turkey": ["animals"], "fish": ["animals"], "butterfly": ["animals"],
+    "squirrel": ["animals", "nature"], "turkey": ["animals", "farm"], "fish": ["animals"], "butterfly": ["animals"],
     "snowman": ["winter"], "snowflake": ["winter", "nature"], "christmas-mittens": ["winter"], "snow-globe": ["winter"],
     "pumpkin": ["nature"], "apple": ["nature"],
 }

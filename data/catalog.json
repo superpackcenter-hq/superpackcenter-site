@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09",
- "count": 47,
+ "generated": "2026-12-10",
+ "count": 50,
  "items": [
   {
    "slug": "kitten-with-yarn",
@@ -985,6 +985,87 @@
    "keywords": "house easy pages black and white easy coloring page of a simple house with a triangle roof, chimney, two windows and a door, a round tree and a sun"
   },
   {
+   "slug": "chicken",
+   "name": "Chicken",
+   "category": "farm-animals",
+   "categoryLabel": "Farm Animals",
+   "tags": [
+    "farm",
+    "animals"
+   ],
+   "url": "/coloring-pages/farm-animals/chicken/",
+   "image": "/previews/singles/chicken-coloring-page.jpg",
+   "thumb": "/previews/thumbs/chicken-coloring-page.jpg",
+   "webp": "/previews/thumbs/chicken-coloring-page.webp",
+   "alt": "Black and white coloring page of a mother hen with a comb, a beak and big tail feathers, two baby chicks and a basket of eggs in the farmyard",
+   "pdf": "/packs/singles/chicken-coloring-page.pdf",
+   "pdfA4": "/packs/singles-a4/chicken-coloring-page-a4.pdf",
+   "ages": [
+    "preschool",
+    "kindergarten"
+   ],
+   "agesLabel": "Ages 3–6",
+   "difficulty": "medium",
+   "difficultyLabel": "Medium",
+   "added": "2026-12-10",
+   "featured": 0,
+   "keywords": "chicken farm animals animals black and white coloring page of a mother hen with a comb, a beak and big tail feathers, two baby chicks and a basket of eggs in the farmyard"
+  },
+  {
+   "slug": "cow",
+   "name": "Cow",
+   "category": "farm-animals",
+   "categoryLabel": "Farm Animals",
+   "tags": [
+    "farm",
+    "animals"
+   ],
+   "url": "/coloring-pages/farm-animals/cow/",
+   "image": "/previews/singles/cow-coloring-page.jpg",
+   "thumb": "/previews/thumbs/cow-coloring-page.jpg",
+   "webp": "/previews/thumbs/cow-coloring-page.webp",
+   "alt": "Black and white coloring page of a smiling spotted cow with horns standing in a meadow next to a wooden fence, with a sun, a cloud and a flower",
+   "pdf": "/packs/singles/cow-coloring-page.pdf",
+   "pdfA4": "/packs/singles-a4/cow-coloring-page-a4.pdf",
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "agesLabel": "Ages 2–5",
+   "difficulty": "easy",
+   "difficultyLabel": "Easy",
+   "added": "2026-12-10",
+   "featured": 0,
+   "keywords": "cow farm animals animals black and white coloring page of a smiling spotted cow with horns standing in a meadow next to a wooden fence, with a sun, a cloud and a flower"
+  },
+  {
+   "slug": "pig",
+   "name": "Pig",
+   "category": "farm-animals",
+   "categoryLabel": "Farm Animals",
+   "tags": [
+    "farm",
+    "animals"
+   ],
+   "url": "/coloring-pages/farm-animals/pig/",
+   "image": "/previews/singles/pig-coloring-page.jpg",
+   "thumb": "/previews/thumbs/pig-coloring-page.jpg",
+   "webp": "/previews/thumbs/pig-coloring-page.webp",
+   "alt": "Black and white coloring page of a happy round pig with a big snout, pointy ears and a curly tail standing in a mud puddle on the farm",
+   "pdf": "/packs/singles/pig-coloring-page.pdf",
+   "pdfA4": "/packs/singles-a4/pig-coloring-page-a4.pdf",
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "agesLabel": "Ages 2–5",
+   "difficulty": "easy",
+   "difficultyLabel": "Easy",
+   "added": "2026-12-10",
+   "featured": 0,
+   "keywords": "pig farm animals animals black and white coloring page of a happy round pig with a big snout, pointy ears and a curly tail standing in a mud puddle on the farm"
+  },
+  {
    "slug": "butterfly",
    "name": "Butterfly",
    "category": "flowers",
@@ -1182,7 +1263,8 @@
    "tags": [
     "thanksgiving",
     "holidays",
-    "animals"
+    "animals",
+    "farm"
    ],
    "url": "/coloring-pages/thanksgiving/turkey/",
    "image": "/previews/singles/turkey.jpg",
@@ -1200,7 +1282,7 @@
    "difficultyLabel": "Easy",
    "added": "2026-11-13",
    "featured": 0,
-   "keywords": "turkey thanksgiving holidays animals black and white coloring page of a smiling turkey standing with a big round fan of feathers"
+   "keywords": "turkey thanksgiving holidays animals farm animals black and white coloring page of a smiling turkey standing with a big round fan of feathers"
   },
   {
    "slug": "cupid-heart",
