@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10",
- "count": 50,
+ "generated": "2026-12-11",
+ "count": 53,
  "items": [
   {
    "slug": "kitten-with-yarn",
@@ -1039,6 +1039,60 @@
    "keywords": "cow farm animals animals black and white coloring page of a smiling spotted cow with horns standing in a meadow next to a wooden fence, with a sun, a cloud and a flower"
   },
   {
+   "slug": "duck",
+   "name": "Duck",
+   "category": "farm-animals",
+   "categoryLabel": "Farm Animals",
+   "tags": [
+    "farm",
+    "animals"
+   ],
+   "url": "/coloring-pages/farm-animals/duck/",
+   "image": "/previews/singles/duck-coloring-page.jpg",
+   "thumb": "/previews/thumbs/duck-coloring-page.jpg",
+   "webp": "/previews/thumbs/duck-coloring-page.webp",
+   "alt": "Black and white coloring page of a mother duck and a little duckling swimming on a pond with cattails, small waves, a sun and a cloud",
+   "pdf": "/packs/singles/duck-coloring-page.pdf",
+   "pdfA4": "/packs/singles-a4/duck-coloring-page-a4.pdf",
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "agesLabel": "Ages 2–5",
+   "difficulty": "easy",
+   "difficultyLabel": "Easy",
+   "added": "2026-12-11",
+   "featured": 0,
+   "keywords": "duck farm animals animals black and white coloring page of a mother duck and a little duckling swimming on a pond with cattails, small waves, a sun and a cloud"
+  },
+  {
+   "slug": "horse",
+   "name": "Horse",
+   "category": "farm-animals",
+   "categoryLabel": "Farm Animals",
+   "tags": [
+    "farm",
+    "animals"
+   ],
+   "url": "/coloring-pages/farm-animals/horse/",
+   "image": "/previews/singles/horse-coloring-page.jpg",
+   "thumb": "/previews/thumbs/horse-coloring-page.jpg",
+   "webp": "/previews/thumbs/horse-coloring-page.webp",
+   "alt": "Black and white coloring page of a friendly horse with a flowing mane and tail standing in a grassy field with flowers, a sun and a cloud",
+   "pdf": "/packs/singles/horse-coloring-page.pdf",
+   "pdfA4": "/packs/singles-a4/horse-coloring-page-a4.pdf",
+   "ages": [
+    "preschool",
+    "kindergarten"
+   ],
+   "agesLabel": "Ages 3–6",
+   "difficulty": "medium",
+   "difficultyLabel": "Medium",
+   "added": "2026-12-11",
+   "featured": 0,
+   "keywords": "horse farm animals animals black and white coloring page of a friendly horse with a flowing mane and tail standing in a grassy field with flowers, a sun and a cloud"
+  },
+  {
    "slug": "pig",
    "name": "Pig",
    "category": "farm-animals",
@@ -1064,6 +1118,33 @@
    "added": "2026-12-10",
    "featured": 0,
    "keywords": "pig farm animals animals black and white coloring page of a happy round pig with a big snout, pointy ears and a curly tail standing in a mud puddle on the farm"
+  },
+  {
+   "slug": "sheep",
+   "name": "Sheep",
+   "category": "farm-animals",
+   "categoryLabel": "Farm Animals",
+   "tags": [
+    "farm",
+    "animals"
+   ],
+   "url": "/coloring-pages/farm-animals/sheep/",
+   "image": "/previews/singles/sheep-coloring-page.jpg",
+   "thumb": "/previews/thumbs/sheep-coloring-page.jpg",
+   "webp": "/previews/thumbs/sheep-coloring-page.webp",
+   "alt": "Black and white coloring page of a fluffy sheep with a curly wool body, a smiling face and floppy ears standing on the grass with flowers",
+   "pdf": "/packs/singles/sheep-coloring-page.pdf",
+   "pdfA4": "/packs/singles-a4/sheep-coloring-page-a4.pdf",
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "agesLabel": "Ages 2–5",
+   "difficulty": "easy",
+   "difficultyLabel": "Easy",
+   "added": "2026-12-11",
+   "featured": 0,
+   "keywords": "sheep farm animals animals black and white coloring page of a fluffy sheep with a curly wool body, a smiling face and floppy ears standing on the grass with flowers"
   },
   {
    "slug": "butterfly",
